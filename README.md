@@ -1,0 +1,1 @@
+This project focuses on performing Multiple Sequence Alignment (MSA) to compare biological sequences and identify conserved regions, variations, and evolutionary relationships. MSA is an essential bioinformatics technique used in gene analysis, protein family classification, and phylogenetic studies.
